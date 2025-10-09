@@ -636,11 +636,11 @@ cmd.load(f"{out_dir}\\{pdb_ref}_ref.pdb", f"{pdb_ref}_ref")
 
 '''
 Минимальные примеры:
-    tm_align_run 1TIE,4FGF
-    tm_align_run 1TIE, 4FGF
-    tm_align_run ref=1TIE, mbl=4FGF
-    tm_align_run ref=1TIE,mbl=4FGF
-    tm_align_run 1TIE 4FGF
+    tm_align 1TIE,4FGF
+    tm_align 1TIE, 4FGF
+    tm_align ref=1TIE, mbl=4FGF
+    tm_align ref=1TIE,mbl=4FGF
+    tm_align 1TIE 4FGF
 '''
 def tm_align_run(*args, **kwargs):
     #Если вызов через ключи
