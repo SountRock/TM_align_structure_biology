@@ -715,10 +715,10 @@ def tm_align_run(*args, **kwargs):
         print(e)
         return
     
-cmd.extend("tm_align_run", tm_align_run)
+cmd.extend("tm_align", tm_align_run)
 print("Минимальные примеры:")
-print("tm_align_run 1TIE,4FGF")
-print("tm_align_run 1TIE, 4FGF")    
-print("tm_align_run ref=1TIE, mbl=4FGF")      
-print("tm_align_run ref=1TIE,mbl=4FGF")          
+print("tm_align 1TIE,4FGF")
+print("tm_align 1TIE, 4FGF")    
+print("tm_align ref=1TIE, mbl=4FGF")      
+print("tm_align ref=1TIE,mbl=4FGF")          
     
